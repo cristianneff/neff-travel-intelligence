@@ -2,153 +2,31 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NEFF Travel Intelligence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Planeje sua viagem com dicas de economia, internet internacional, mobilidade e comparação de custos em dinheiro e milhas.">
+<title>NEFF Travel Intelligence | Viaje mais. Pague menos.</title>
 <style>
-* { box-sizing: border-box; }
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #081526;
-    color: #ffffff;
-}
-header {
-    padding: 25px 8%;
-    border-bottom: 1px solid #243950;
-}
-.logo {
-    font-size: 28px;
-    font-weight: bold;
-    letter-spacing: 3px;
-}
-.logo span { color: #38bdf8; }
-.hero {
-    text-align: center;
-    padding: 90px 20px;
-    background: linear-gradient(135deg, #081526, #123b60);
-}
-.hero h1 {
-    font-size: clamp(36px, 6vw, 64px);
-    margin: 20px 0;
-}
-.hero p {
-    color: #cbd5e1;
-    font-size: 20px;
-    max-width: 750px;
-    margin: auto;
-    line-height: 1.6;
-}
-.status {
-    display: inline-block;
-    background: #164e63;
-    color: #a5f3fc;
-    padding: 10px 20px;
-    border-radius: 30px;
-}
-section {
-    max-width: 1200px;
-    margin: auto;
-    padding: 50px 25px;
-}
-h2 { text-align: center; }
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 20px;
-    margin-top: 35px;
-}
-.card {
-    background: #12263d;
-    border: 1px solid #28435e;
-    border-radius: 16px;
-    padding: 30px;
-}
-.card h3 { color: #38bdf8; }
-.card p {
-    color: #cbd5e1;
-    line-height: 1.6;
-}
-.about {
-    text-align: center;
-    line-height: 1.8;
-    color: #cbd5e1;
-}
-footer {
-    text-align: center;
-    padding: 35px 20px;
-    border-top: 1px solid #243950;
-    color: #94a3b8;
-    font-size: 14px;
-}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px Arial,sans-serif;background:#081526;color:#fff;line-height:1.6}header{border-bottom:1px solid #28435e;padding:20px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px}.logo{font-size:26px;font-weight:bold;letter-spacing:3px}.logo span,h3{color:#38bdf8}small{color:#cbd5e1}nav{display:flex;flex-wrap:wrap;gap:18px}a{color:#7dd3fc}nav a{text-decoration:none}.hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#081526,#123b60)}h1{font-size:clamp(36px,6vw,64px);line-height:1.15;margin:20px 0}.hero p{max-width:720px;margin:20px auto;color:#cbd5e1;font-size:20px}.status{display:inline-block;background:#164e63;color:#a5f3fc;padding:8px 18px;border-radius:30px}section{max-width:1200px;margin:auto;padding:42px 24px}h2{text-align:center;font-size:30px}.intro{text-align:center;color:#cbd5e1}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:25px}.card{background:#12263d;border:1px solid #28435e;border-radius:16px;padding:25px;display:flex;flex-direction:column}.card h3{margin:8px 0}.card p{color:#cbd5e1;flex:1}.btn,button{display:inline-block;background:#38bdf8;color:#081526;border:0;border-radius:9px;padding:12px 18px;font-weight:bold;text-decoration:none;cursor:pointer;text-align:center}.pending{color:#94a3b8;font-size:14px}.calculator{max-width:720px;margin:auto;background:#12263d;border:1px solid #28435e;border-radius:16px;padding:24px}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}label{display:block}input{display:block;width:100%;padding:12px;margin:6px 0 12px;border:1px solid #54718d;border-radius:8px;background:#081526;color:#fff;font-size:16px}output{display:block;margin-top:20px;color:#a5f3fc;white-space:pre-line}.about{text-align:center;color:#cbd5e1}footer{text-align:center;border-top:1px solid #28435e;padding:30px 20px;color:#94a3b8;font-size:14px}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
 </style>
 </head>
 <body>
-
-<header>
-    <div class="logo">✈ NEFF <span>TRAVEL</span></div>
-    <small>TRAVEL INTELLIGENCE</small>
-</header>
-
-<div class="hero">
-    <div class="status">Plataforma em desenvolvimento</div>
-    <h1>Viaje mais. Pague menos.</h1>
-    <p>
-        Tecnologia e inteligência para descobrir
-        oportunidades de viagens aéreas,
-        comparar tarifas e planejar sua próxima viagem.
-    </p>
-</div>
-
-<section>
-    <h2>Nossas futuras ferramentas</h2>
-    <div class="cards">
-        <div class="card">
-            <h3>✈ Radar de Passagens</h3>
-            <p>Pesquisa de oportunidades nacionais e internacionais.</p>
-        </div>
-        <div class="card">
-            <h3>💎 Inteligência de Milhas</h3>
-            <p>Comparação de programas de fidelidade e resgates.</p>
-        </div>
-        <div class="card">
-            <h3>📊 Histórico de Preços</h3>
-            <p>Análise de tarifas e identificação de oportunidades.</p>
-        </div>
-        <div class="card">
-            <h3>🔔 Alertas Inteligentes</h3>
-            <p>Monitoramento de promoções e redução de preços.</p>
-        </div>
-        <div class="card">
-            <h3>🌎 Explorar Destinos</h3>
-            <p>Descubra possibilidades de viagens pelo Brasil e pelo mundo.</p>
-        </div>
-        <div class="card">
-            <h3>💰 Comparador Financeiro</h3>
-            <p>Comparação do custo de viagens em dinheiro e milhas.</p>
-        </div>
-    </div>
-</section>
-
-<section class="about">
-    <h2>Sobre a NEFF Travel Intelligence</h2>
-    <p>
-        Somos um projeto independente de tecnologia
-        voltado à pesquisa e comparação de oportunidades
-        de viagens.
-    </p>
-    <p>
-        Nossa plataforma está em desenvolvimento.
-        Não comercializamos nem emitimos passagens aéreas.
-        As futuras ofertas deverão ser confirmadas
-        diretamente com os fornecedores responsáveis.
-    </p>
-</section>
-
-<footer>
-    NEFF Travel Intelligence © 2026<br>
-    Tecnologia, inteligência e economia em viagens.<br>
-    Brasil
-</footer>
-
-</body>
-</html>
+<header><div><div class="logo">✈ NEFF <span>TRAVEL</span></div><small>TRAVEL INTELLIGENCE</small></div><nav aria-label="Menu principal"><a href="#servicos">Serviços</a><a href="#milhas">Milhas</a><a href="#guias">Guias</a><a href="#sobre">Sobre</a></nav></header>
+<main>
+<div class="hero"><span class="status">Portal em evolução</span><h1>Viaje mais. Pague menos.</h1><p>Tecnologia, inteligência e informação para planejar sua próxima viagem e comparar seus custos.</p><a class="btn" href="#servicos">Explorar serviços</a></div>
+<section id="servicos"><h2>Planeje sua viagem</h2><p class="intro">Explore os serviços disponíveis e acompanhe as próximas novidades.</p><div class="cards">
+<article class="card"><h3>📱 Internet internacional</h3><p>Conheça os planos eSIM da Yesim. Confira a cobertura, a compatibilidade do aparelho e as condições antes de comprar.</p><a class="btn" href="https://yesim.tpk.lu/SHIj886E" target="_blank" rel="sponsored noopener noreferrer">Consultar Yesim</a></article>
+<article class="card"><h3>🚲 Bicicletas e motos</h3><p>Consulte opções de aluguel no seu destino com a BikesBooking. Confira seguros, habilitação e condições locais.</p><a class="btn" href="https://bikesbooking.tpk.lu/tcip5nhj" target="_blank" rel="sponsored noopener noreferrer">Consultar BikesBooking</a></article>
+<article class="card"><h3>✈ Passagens aéreas</h3><p>Futura pesquisa de oportunidades nacionais e internacionais.</p><span class="pending">Em desenvolvimento</span></article>
+<article class="card"><h3>🏨 Hospedagem</h3><p>Futura pesquisa de hotéis, apartamentos e outras acomodações.</p><span class="pending">Em desenvolvimento</span></article>
+<article class="card"><h3>🚗 Aluguel de carros</h3><p>Futura comparação de opções de mobilidade.</p><span class="pending">Em desenvolvimento</span></article>
+<article class="card"><h3>🎟 Passeios e atrações</h3><p>Futura seleção de experiências e ingressos.</p><span class="pending">Em desenvolvimento</span></article>
+<article class="card"><h3>🚕 Transfers</h3><p>Futuras opções de transporte entre aeroportos e hospedagens.</p><span class="pending">Em desenvolvimento</span></article>
+<article class="card"><h3>🔔 Alertas e histórico de preços</h3><p>Futuro monitoramento de tarifas e oportunidades.</p><span class="pending">Em desenvolvimento</span></article>
+</div><p class="intro"><small>Alguns links são de afiliados. Podemos receber comissão por compras elegíveis realizadas por meio deles.</small></p></section>
+<section id="milhas"><h2>Calculadora de milhas</h2><p class="intro">Compare o preço em dinheiro com o custo estimado de um resgate.</p><form class="calculator" id="calc"><div class="fields"><label>Preço total em dinheiro (R$)<input id="cash" type="number" min="0.01" step="0.01" required placeholder="2500"></label><label>Milhas necessárias<input id="miles" type="number" min="1" step="1" required placeholder="60000"></label><label>Custo de 1.000 milhas (R$)<input id="rate" type="number" min="0" step="0.01" required placeholder="25"></label><label>Taxas do resgate (R$)<input id="fees" type="number" min="0" step="0.01" required value="0"></label></div><button type="submit">Comparar custos</button><output id="result" aria-live="polite"></output><small>Estimativa baseada nos valores informados. Não considera benefícios, milhas acumuladas na compra ou diferenças de regras tarifárias.</small></form></section>
+<section id="guias"><h2>Guias de viagem</h2><div class="cards"><article class="card"><h3>Como economizar em passagens</h3><p>Compare datas próximas, aeroportos alternativos e o preço final com bagagem. Uma tarifa aparentemente barata pode custar mais depois de incluir os serviços necessários. Confira também as regras de alteração e cancelamento.</p></article><article class="card"><h3>Como escolher um eSIM</h3><p>Verifique se o celular aceita eSIM e está desbloqueado. Compare cobertura no destino, franquia de dados, validade e possibilidade de compartilhar internet. Confira quando o plano começa a valer antes de ativá-lo.</p></article><article class="card"><h3>Dinheiro ou milhas?</h3><p>Compare o preço total da passagem com o custo de aquisição ou valor atribuído às milhas, somado às taxas do resgate. Use a calculadora acima e confira se as duas tarifas oferecem condições equivalentes.</p></article></div></section>
+<section id="sobre" class="about"><h2>Sobre a NEFF Travel Intelligence</h2><p>Somos um projeto independente de tecnologia voltado à pesquisa e comparação de oportunidades de viagens pelo Brasil e pelo mundo.</p><p>Não comercializamos nem emitimos passagens aéreas. Compras, preços, disponibilidade e atendimento são de responsabilidade dos respectivos fornecedores. Nossas ferramentas de pesquisa e monitoramento estão em desenvolvimento.</p><h3>Privacidade e transparência</h3><p>Esta versão não solicita cadastro nem envia os valores da calculadora a um servidor. Sites externos podem utilizar cookies e tratar dados conforme suas próprias políticas. Links comerciais são identificados como links de afiliados.</p></section>
+</main><footer>NEFF Travel Intelligence © 2026<br>Tecnologia, inteligência e economia em viagens.<br>Brasil</footer>
+<script>
+const money=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});document.getElementById('calc').addEventListener('submit',function(e){e.preventDefault();const cash=Number(document.getElementById('cash').value),miles=Number(document.getElementById('miles').value),rate=Number(document.getElementById('rate').value),fees=Number(document.getElementById('fees').value);const cost=miles/1000*rate+fees,diff=cash-cost;document.getElementById('result').textContent='Custo estimado em milhas: '+money.format(cost)+'\n'+(Math.abs(diff)<0.005?'Custos equivalentes.':(diff>0?'Milhas':'Dinheiro')+' custa '+money.format(Math.abs(diff))+' menos nesta simulação.');});
+</script></body></html>
